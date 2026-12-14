@@ -1,0 +1,46 @@
+# pastas de compilação e BD do Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+qdb/
+
+# arquivos gerados pelo Quartus
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jic
+*.rbf
+*.ttf
+*.done
+*.qws
+*.sld
+*.bak
+*.orig
+*.qar
+*.qarlog
+*.qdf
+*.eqn
+*.html
+*.ddb
+*.edd
+*.cnf
+
+# arquivos de simulação - ModelSim
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vcd
+*.ghw
+*.cf
+
+# arquivos do sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
